@@ -1,5 +1,6 @@
-export const WHATSAPP_NUMBER = '919873764268';
-export const WHATSAPP_DISPLAY = '+91 9873764268';
+export const WHATSAPP_NUMBER = '919899298398';
+export const WHATSAPP_DISPLAY = '+91 9899298398';
+export const PHONE_SCHEMA = '+91-9899298398';
 export const EMAIL_ADDRESS = 'scalebuzzz@gmail.com';
 export const INSTAGRAM_HANDLE = '@_scalebuzz_';
 export const INSTAGRAM_URL = 'https://instagram.com/_scalebuzz_';

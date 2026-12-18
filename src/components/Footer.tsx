@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowUp, MessageSquare } from 'lucide-react';
-import { openWhatsAppInquiry, WHATSAPP_DISPLAY, EMAIL_ADDRESS, INSTAGRAM_HANDLE, INSTAGRAM_URL } from '../utils/whatsapp';
+import { openWhatsAppInquiry, WHATSAPP_NUMBER, WHATSAPP_DISPLAY, EMAIL_ADDRESS, INSTAGRAM_HANDLE, INSTAGRAM_URL } from '../utils/whatsapp';
 
 interface FooterProps {
   onNavigate: (sectionId: string) => void;
@@ -61,6 +61,13 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               DIRECT CONTACT & SOCIALS
             </span>
             <div className="space-y-2 text-xs font-mono text-zinc-300">
+              <p className="flex items-center gap-2">
+                <span className="text-zinc-500">Phone:</span>
+                <a href={`tel:+${WHATSAPP_NUMBER}`} className="text-white font-bold underline hover:text-emerald-300 transition-colors">
+                  {WHATSAPP_DISPLAY}
+                </a>
+              </p>
+
               <p className="flex items-center gap-2">
                 <span className="text-zinc-500">WhatsApp:</span>
                 <button

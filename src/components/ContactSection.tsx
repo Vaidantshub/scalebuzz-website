@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { ArrowUpRight, CheckCircle2, Loader2, MessageSquare } from 'lucide-react';
-import { openWhatsAppInquiry, WHATSAPP_DISPLAY, EMAIL_ADDRESS, INSTAGRAM_HANDLE, INSTAGRAM_URL } from '../utils/whatsapp';
+import { openWhatsAppInquiry, WHATSAPP_NUMBER, WHATSAPP_DISPLAY, EMAIL_ADDRESS, INSTAGRAM_HANDLE, INSTAGRAM_URL } from '../utils/whatsapp';
 
 interface ContactSectionProps {
   selectedProjectType?: string;
@@ -38,7 +38,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ selectedProjectT
 
     setTimeout(() => {
       setStatus('success');
-      // Automatically send query to WhatsApp +91 9873764268
+      // Automatically send query to WhatsApp {WHATSAPP_DISPLAY}
       openWhatsAppInquiry({
         name: formData.name,
         email: formData.email,
@@ -78,6 +78,13 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ selectedProjectT
               </div>
 
               <div className="space-y-2 text-zinc-300">
+                <p className="flex items-center gap-2">
+                  <span className="text-zinc-500">Phone:</span>
+                  <a href={`tel:+${WHATSAPP_NUMBER}`} className="text-white font-bold underline hover:text-emerald-400 transition-colors">
+                    {WHATSAPP_DISPLAY}
+                  </a>
+                </p>
+
                 <p className="flex items-center gap-2">
                   <span className="text-zinc-500">WhatsApp:</span>
                   <button
@@ -258,7 +265,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ selectedProjectT
                   ) : (
                     <>
                       <MessageSquare className="w-4 h-4 text-white" />
-                      SEND INQUIRY VIA WHATSAPP (+91 9873764268)
+                      SEND INQUIRY VIA WHATSAPP ({WHATSAPP_DISPLAY})
                       <ArrowUpRight className="w-4 h-4 text-white group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                     </>
                   )}

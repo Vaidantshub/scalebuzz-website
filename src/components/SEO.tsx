@@ -1,6 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { FAQS } from '../data/agencyData';
+import { PHONE_SCHEMA } from '../utils/whatsapp';
 
 interface SEOProps {
   title?: string;
@@ -48,7 +49,7 @@ export const SEO: React.FC<SEOProps> = ({
       }
     ],
     "email": "scalebuzzz@gmail.com",
-    "telephone": "+91-9873764268",
+    "telephone": PHONE_SCHEMA,
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Rohini",
@@ -57,7 +58,7 @@ export const SEO: React.FC<SEOProps> = ({
     },
     "contactPoint": {
       "@type": "ContactPoint",
-      "telephone": "+91-9873764268",
+      "telephone": PHONE_SCHEMA,
       "contactType": "customer service",
       "availableLanguage": ["English", "Hindi"]
     },

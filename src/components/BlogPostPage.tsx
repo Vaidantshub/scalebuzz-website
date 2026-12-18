@@ -2,7 +2,7 @@ import React, { useEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { ArrowLeft, Calendar, Clock, User, Share2, MessageSquare, CheckCircle2 } from 'lucide-react';
 import { BlogPost, BLOG_POSTS } from '../data/blogData';
-import { openWhatsAppInquiry } from '../utils/whatsapp';
+import { openWhatsAppInquiry, WHATSAPP_DISPLAY } from '../utils/whatsapp';
 
 interface BlogPostPageProps {
   post: BlogPost;
@@ -319,7 +319,7 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, onGoBack, onSe
             Planning a Website Project? Let's Talk.
           </h3>
           <p className="text-sm text-zinc-300 max-w-xl mx-auto leading-relaxed">
-            Message our founders directly on WhatsApp at <strong>+91 9873764268</strong>. We'll give you a transparent breakdown of timeline, tech stack, and costs within 24 hours.
+            Message our founders directly on WhatsApp at <strong>{WHATSAPP_DISPLAY}</strong>. We'll give you a transparent breakdown of timeline, tech stack, and costs within 24 hours.
           </p>
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
             <button
@@ -327,7 +327,7 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, onGoBack, onSe
               className="w-full sm:w-auto px-8 py-4 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs font-mono uppercase tracking-widest rounded-full transition-all inline-flex items-center justify-center gap-2 shadow-xl hover:scale-105 active:scale-95"
             >
               <MessageSquare className="w-4 h-4" />
-              CHAT DIRECTLY ON WHATSAPP (+91 9873764268)
+              CHAT DIRECTLY ON WHATSAPP ({WHATSAPP_DISPLAY})
             </button>
             <button
               onClick={onGoBack}

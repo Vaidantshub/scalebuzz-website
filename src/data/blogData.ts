@@ -324,7 +324,7 @@ If your business is located in **Rohini (Sector 7, 8, 9, 10, 14, 24), Pitampura,
 2. **Cutting-Edge Tech Stack:** While competitor agencies are still selling outdated 2018 PHP templates, we deliver modern Next.js and 3D WebGL architectures that position your brand ahead of the curve.
 3. **Engineered for Conversions:** We don't just hand over a design; we build optimized sales funnels with instant WhatsApp integration, clear value propositions, and fast-loading checkout flows.
 
-Ready to elevate your digital presence? **[Contact ScaleBuzz today](https://scalebuzz.in)** or WhatsApp us at **+91 9873764268** to discuss your project.
+Ready to elevate your digital presence? **[Contact ScaleBuzz today](https://scalebuzz.in)** or call/WhatsApp us at **+91 9899298398** to discuss your project.
     `
   }
 ];

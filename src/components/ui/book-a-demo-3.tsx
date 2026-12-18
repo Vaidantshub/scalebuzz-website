@@ -234,7 +234,7 @@ const Bookademo3 = () => {
               </div>
 
               <Button className="w-full h-12 text-xs font-mono uppercase tracking-wider font-bold bg-emerald-600 hover:bg-emerald-500 text-white">
-                Connect via WhatsApp (+91 9873764268)
+                Connect via WhatsApp ({WHATSAPP_DISPLAY})
               </Button>
 
               <div className="flex space-x-2 pt-2">

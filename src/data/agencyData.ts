@@ -573,6 +573,6 @@ export const FAQS: FAQItem[] = [
     id: 'faq-8',
     category: 'Process',
     question: 'How do we start a project with ScaleBuzz?',
-    answer: 'Simply complete our contact form below or message us directly on WhatsApp at +91 9873764268, or email us at scalebuzzz@gmail.com. We will review your project details and schedule a 30-minute discovery conversation within 24 hours.'
+    answer: 'Simply complete our contact form below or call/message us directly on WhatsApp at +91 9899298398, or email us at scalebuzzz@gmail.com. We will review your project details and schedule a 30-minute discovery conversation within 24 hours.'
   }
 ];
